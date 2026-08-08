@@ -52,6 +52,9 @@ Desenvolvedor Full-Stack finalizando curso técnico em informática integrado ao
   <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=000" alt="Render">
   <img src="https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white" alt="Firebase">
 </div>
+
+### 📖 Acompanhe minha trilha na [Jornada Dev](./TRILHA.md)!
+
 ---
 
 ### 📊 Estatísticas do GitHub
