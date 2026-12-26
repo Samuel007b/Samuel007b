@@ -2,7 +2,7 @@
 
 * Técnico em informática
 
-Desenvolvedor Full-Stack finalizando curso técnico em informática integrado ao ensino médio no IFNMG - Campus Salinas.
+Desenvolvedor Full-Stack com formação no curso técnico em informática integrado ao ensino médio no IFNMG - Campus Salinas (2024-2026).
 
 <div align="center">
   <img src="https://res.cloudinary.com/dwgsdq6uc/image/upload/v1783872329/samuelVit_mb3usu.gif" alt="Typing SVG" />
@@ -10,8 +10,8 @@ Desenvolvedor Full-Stack finalizando curso técnico em informática integrado ao
 
 ## 👨‍💻 Sobre Mim
 
-* 🔭 Atualmente atuando como estagiário em projetos internos da instituição.
-* 🌱 Estudando no Instituto Federal do Norte de Minas Gerais (IFNMG).
+* 🔭 Atualmente atuando em projetos pessoais e em projetos internos da instituição.
+* 🌱 Técnico em Informática pelo Instituto Federal do Norte de Minas Gerais (IFNMG).
 * 💻 Atuando no desenvolvimento Full-stack, desenvolvendo interfaces web e mobile a backends robustos.
 * 🏗️ Focado no desenvolvimento Mobile, utilizando tecnologias como React Native, Expo e Flutter.
 * ⚙️ Trabalhando constantemente com APIs, aplicativos e sites.
